@@ -43,3 +43,5 @@ Open http://localhost:8000.
 | Hacker News | Stories | Cached 10 minutes |
 
 Posts are shown as short excerpts and always link to the original.
+
+Font: [Schibsted Grotesk](https://fonts.google.com/specimen/Schibsted+Grotesk), SIL Open Font License 1.1.
